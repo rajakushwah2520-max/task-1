@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Webpage</h1>
+        <p>Learning HTML, CSS, and JavaScript with ApexPlanet!</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About This Page</h2>
+            <p>This is a simple webpage created to practice basic web development concepts. 
+            It includes HTML structure, CSS styling, and a touch of JavaScript for interactivity.</p>
+            <img src="https://via.placeholder.com/400x200" alt="Sample Image">
+        </section>
+
+        <section>
+            <h2>Learn More</h2>
+            <p>Visit <a href="https://developer.mozilla.org/en-US/" target="_blank">MDN Web Docs</a> to learn more about web technologies.</p>
+        </section>
+
+        <button id="alertBtn">Click Me!</button>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ApexPlanet Software Pvt Ltd</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
